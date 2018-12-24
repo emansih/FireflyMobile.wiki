@@ -4,7 +4,7 @@
 2. Click on `Options`, then `profile`
 3. Scroll down to `OAuth Clients` section and click on `Create New Client`
 4. Use any name and ensure you are using `http://empty` as your redirect URL. 
-<img src="https://github.com/emansih/FireflyMobile/blob/master/art/firefly-web-oauth-dialog.png" height="400" width="1100">
+<img src="https://github.com/emansih/FireflyMobile/blob/master/art/firefly-web-oauth-dialog.png" height="400" width="800">
 
 5. Click `Save Changes`
 6. Copy the client secret that you have just created
@@ -13,6 +13,17 @@
 7. Paste it into the mobile app login screen under `secret` field
 <img src="https://github.com/emansih/FireflyMobile/blob/master/art/firefly-mobile-oauth.jpg" height="800" width="400">
 
+Click sign in and you will be bought to your Firefly III instance. Complete the sign in process.
+
+For Chromium based browsers, you will be redirected back to the app once authentication is successful. 
+
+For Firefox and it's derivatives, there is an extra step. Once authentication is completed, you will be shown a `Server not found` error message similar to:
+
+
+<img src="https://user-images.githubusercontent.com/5896415/50226682-cd177380-03de-11e9-80c3-0ce4d6079046.png" height="800" width="400">
+
+Click on refresh and then click on the Android icon in the address bar, you will be redirected back to the app.
+
 ---
 ### Personal Access Tokens(PAT)
 
@@ -20,4 +31,7 @@
 2. Give it any name, it does not matter. 
 3. Click on `create`
 4. Copy the content of the text box
+<img src="https://github.com/emansih/FireflyMobile/blob/master/art/firefly-web-pat-dialog.png" height="400" width="400">
+
 5. Paste it into the app
+<img src="https://github.com/emansih/FireflyMobile/blob/master/art/firefly-mobile-pat.jpg" height="800" width="400">

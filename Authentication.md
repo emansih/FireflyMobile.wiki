@@ -3,7 +3,7 @@
 1. Login to your Firefly instance
 2. Click on `Options`, then `profile`
 3. Scroll down to `OAuth Clients` section and click on `Create New Client`
-4. Use any name and ensure you are using `http://empty` OR `https://empty` as your redirect URL. 
+4. Use any name and ensure you are using `http://empty` as your redirect URL. 
 <img src="https://github.com/emansih/FireflyMobile/blob/master/art/firefly-web-oauth-dialog.png" height="400" width="800">
 
 5. Click `Save Changes`

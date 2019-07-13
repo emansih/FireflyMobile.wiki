@@ -15,14 +15,37 @@
 
 Click sign in and you will be bought to your Firefly III instance. Complete the sign in process.
 
+# Chromium Browsers
+
 For Chromium based browsers, you will be redirected back to the app once authentication is successful. 
 
-For Firefox and it's derivatives, there is an extra step. Once authentication is completed, you will be shown a `Server not found` error message similar to:
+
+# Firefox Browsers
+
+For Firefox and it's derivatives(Fennec / Firefox focus), there is an extra step. Once authentication is completed, you will be shown a `Server not found` error message similar to:
 
 
 <img src="https://user-images.githubusercontent.com/5896415/50226682-cd177380-03de-11e9-80c3-0ce4d6079046.png" height="800" width="400">
 
 Click on refresh and then click on the Android icon in the address bar, you will be redirected back to the app.
+
+# FOSS Browser
+
+For [FOSS Browser](https://github.com/scoute-dich/browser), the steps are somewhat similar to Firefox. 
+
+1. Click on the notification that pops up
+
+[](fossbrowser_notification.jpg)
+
+2. You will be shown a `ERR_NAME_NOT_RESOLVED` error message. Click on the overflow menu button
+
+[](fossbrowser_page_not_found.jpg)
+
+3. Click on share button and `Open link with ...`
+
+[](fossbrowser_openwith.jpg)
+
+
 
 ---
 ### Personal Access Tokens(PAT)

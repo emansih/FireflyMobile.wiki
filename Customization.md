@@ -1,3 +1,11 @@
+**Change the default oAuth callback URL**
+
+1. Change `config.hostname` value in [`config.properties`](app/config.properties) to your desired value.
+
+
+**Certificate pinning**
+
+
 There are many write up on the internet with regards to certificate pinning. This project shall not go into details.
 <sup>[1](https://developer.android.com/training/articles/security-ssl)</sup> <sup>[2](https://medium.com/@appmattus/android-security-ssl-pinning-1db8acb6621e)</sup>
 <sup>[3](https://security.stackexchange.com/a/29990)</sup>

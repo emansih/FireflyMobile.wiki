@@ -1,6 +1,6 @@
-**Change the default oAuth callback URL**
+**Changing the default oAuth callback URL**
 
-1. Change `config.hostname` value in [`config.properties`](app/config.properties) to your desired value.
+1. Change `config.hostname` value in [`config.properties`](https://github.com/emansih/FireflyMobile/blob/master/app/config.properties) to your desired value and build your own APK. 
 
 
 **Certificate pinning**

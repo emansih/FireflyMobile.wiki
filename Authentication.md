@@ -1,3 +1,5 @@
+See this [page](https://github.com/emansih/FireflyMobile/wiki/Self-Signed-Cert) if you are using a self signed cert. 
+
 ### Open Authentication(OAuth)
 
 1. Login to your Firefly instance

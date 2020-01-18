@@ -2,7 +2,7 @@ There were many times where people had issues with regards to self signed cert. 
 
 1. Locate your `SSLCertificateFile`(mine is located at `/etc/ssl/certs/selfsigned.crt`)
 
-2. Convert your to `pem` format
+2. Convert your `crt` file to `pem` format
 
 ```
 openssl x509 -in /etc/ssl/certs/selfsigned.crt -out $HOME/selfsigned.pem -outform PEM

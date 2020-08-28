@@ -1,4 +1,4 @@
-As of v3.0.0, it is possible to automate using Tasker. Open Tasker and go to `Plugin`.
+As of v3.0.0, it is possible to automate using Tasker. Open tasks in Tasker and go to `Plugin`.
 
 
 Some caveats:

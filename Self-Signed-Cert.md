@@ -5,3 +5,5 @@ There were many times where people had issues with regards to self signed cert. 
 3. Pick the cert at PAT / OAuth screen 
 
 (As of writing, both `PEM` and `CRT` format are supported.)
+
+If you do not want to do the above steps, you can install your cert into Android's trust store. The app <ins>trust</ins> everything in your system or user installed certificate store. 

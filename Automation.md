@@ -1,4 +1,6 @@
-As of v3.0.0, it is possible to automate using Tasker. Open tasks in Tasker and go to `Plugin`. The textfields support Tasker variables, click on the blue icon at the side to access them. 
+As of v3.0.0, it is possible to automate using [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), [Automate](https://play.google.com/store/apps/details?id=com.llamalab.automate), [Automagic](https://automagic4android.com/download_en.html) or any automation apps that support Tasker plugins. 
+
+Open tasks in Tasker and go to `Plugin`. The textfields support Tasker variables, click on the blue icon at the side to access them. 
 
 1. Make sure the `date` field is in `YYYY-MM-DD` format.
 2. Make sure the `time` field is in `HH:MM` format.(only 24 hour clock is supported)
